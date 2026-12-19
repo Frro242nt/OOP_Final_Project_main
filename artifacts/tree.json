@@ -1,0 +1,13 @@
+{
+  "configuration": {
+    "dataset": "breast_cancer",
+    "model": "tree",
+    "metric": "f1",
+    "test_size": 0.25,
+    "random_state": 42
+  },
+  "model": "DecisionTreeClassifier",
+  "metric": "f1",
+  "metric_value": 0.9497,
+  "status": "ok"
+}
